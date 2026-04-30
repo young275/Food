@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>더현대 F&B 추천</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>더현대 서울 F&B 가이드</h1>
+
+<div class="buttons">
+  <button onclick="filterCategory('all')">전체</button>
+  <button onclick="filterCategory('korean')">한식</button>
+  <button onclick="filterCategory('chinese')">중식</button>
+  <button onclick="filterCategory('western')">양식</button>
+  <button onclick="filterCategory('dessert')">디저트</button>
+</div>
+
+<h2>🔥 인기 추천</h2>
+<div id="top3" class="grid"></div>
+
+<h2>📋 전체 리스트</h2>
+<div id="container" class="grid"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
